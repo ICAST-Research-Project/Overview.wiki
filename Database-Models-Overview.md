@@ -17,6 +17,15 @@ curators role:
 
 Artists role:
 - Name*
-- contact details*
-- bio*
-- art work description*
+- contact details* [social media, email, ph]
+- bio* (Free Form)
+> Background
+> Education
+> Upcoming events
+> Artist statement 
+
+- Add art works (n number of artwork)
+> Artwork description* (Free form)
+
+> Image(s) of the Artwork 
+
