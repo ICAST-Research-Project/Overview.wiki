@@ -20,6 +20,4 @@
 * exhibitions.curator_id assigns responsibility for selecting and running the exhibition.
 
 
-![Museum](https://github.com/user-attachments/assets/688fea03-326e-47e8-a3cf-97c3de49949e)
-
 
