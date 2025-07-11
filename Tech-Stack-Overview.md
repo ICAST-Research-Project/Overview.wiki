@@ -1,4 +1,4 @@
-**Dashboard:** Next.js, Postgresql(Neon db), Image Uploads(AWS s3, uploadthing, ImageKit)
+**Dashboard:** Next.js, Tailwind CSS, shadcn/ui, Postgresql(Neon db), drizzle ORM, Image Uploads(AWS s3, uploadthing, ImageKit), Upstash
 
 **Mobile App:** React Native, Firebase Authentication
 
